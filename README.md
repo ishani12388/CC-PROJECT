@@ -168,30 +168,30 @@ Jain's index is computed over the two tenants' deadline-met rates (1.0 = equal t
 
 ## 7. Graphs
 
-All graphs are generated from the result files by `make_graphs.py` and saved in `graphs/`.
+All graphs are generated from the result files by `make_graphs.py`.
 
 ### Experiment 1: Baseline vs EDF
-![Experiment 1](graphs/1_exp1_baseline_vs_edf.png)
+![Experiment 1](1_exp1_baseline_vs_edf.png)
 
 ### Deadlines met per policy
-![Deadlines met](graphs/2_deadlines_met.png)
+![Deadlines met](2_deadlines_met.png)
 
 ### Per-seed results
-![Per seed](graphs/3_per_seed.png)
+![Per seed](3_per_seed.png)
 
 ### Per-tenant deadline-met rate
-![Tenant rates](graphs/4_tenant_rates.png)
+![Tenant rates](4_tenant_rates.png)
 
 ### Jain's fairness index
-![Jain](graphs/5_jain_fairness.png)
+![Jain](5_jain_fairness.png)
 
 The y-axis starts at 0.95, so the gaps look bigger than they are. All policies are between 0.963 and 0.999.
 
 ### Ablation
-![Ablation](graphs/6_ablation.png)
+![Ablation](6_ablation.png)
 
 ### Deadline satisfaction vs fairness
-![Trade-off](graphs/7_tradeoff.png)
+![Trade-off](7_tradeoff.png)
 
 ---
 
@@ -227,20 +227,13 @@ The y-axis starts at 0.95, so the gaps look bigger than they are. All policies a
 | `risk.py`, `make_risk.py` | Risk-aware variant |
 | `hard_results.txt`, `rfds_results.txt`, `ablation_results.txt`, `risk_results.txt` | Raw run logs |
 | `summary.py`, `summary.txt` | Computes deadlines met, per-tenant rates and Jain's index |
-| `make_graphs.py`, `graphs/` | Generates the 7 result graphs |
+| `make_graphs.py`, `1_...png` to `7_...png` | Generates and stores the 7 result graphs |
 
 ---
 
 ## 11. Screenshots
 
-<!-- After uploading the images to a screenshots/ folder, change the file names below to match. -->
-
-| Step | Screenshot |
-|---|---|
-| Cluster nodes | ![nodes](screenshots/1.png) |
-| Experiment 1 output | ![exp1](screenshots/2.png) |
-| Summary table | ![summary](screenshots/3.png) |
-| Git push | ![push](screenshots/4.png) |
+Terminal screenshots of the runs will be added after the next lab session.
 
 ---
 
