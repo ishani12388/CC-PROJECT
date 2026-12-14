@@ -1,0 +1,5 @@
+c = open("hard.py").read()
+c = c.replace('j["due"] - j["est"]}', 'j["due"] - j["est"],\n       "rfds": lambda j: (now + j["est"] > j["due"], used[j["tenant"]], j["due"])}')
+c = c.replace('[], {}, 0\n', '[], {}, 0\nused = {"a": 0, "b": 0}\n')
+c = c.replace('queue.remove(j)\n', 'queue.remove(j)\n        used[j["tenant"]] += j["est"]\n')
+open("rfds.py", "w").write(c)

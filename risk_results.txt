@@ -1,0 +1,65 @@
+j02 tenant b finished 34 due 37 MET
+j01 tenant b finished 38 due 46 MET
+j00 tenant a finished 46 due 62 MET
+j06 tenant b finished 80 due 100 MET
+j05 tenant b finished 86 due 79 MISSED
+j04 tenant b finished 101 due 106 MET
+j11 tenant a finished 112 due 147 MET
+j03 tenant a finished 114 due 75 MISSED
+j07 tenant b finished 144 due 93 MISSED
+j10 tenant b finished 153 due 96 MISSED
+j09 tenant a finished 154 due 112 MISSED
+j08 tenant b finished 192 due 138 MISSED
+risk seed=6 met=6/12
+j00 tenant a finished 34 due 38 MET
+j02 tenant a finished 34 due 51 MET
+j01 tenant a finished 52 due 60 MET
+j04 tenant a finished 85 due 93 MET
+j06 tenant b finished 85 due 114 MET
+j09 tenant b finished 87 due 116 MET
+j03 tenant b finished 101 due 59 MISSED
+j05 tenant a finished 109 due 56 MISSED
+j11 tenant b finished 112 due 100 MISSED
+j07 tenant a finished 145 due 110 MISSED
+j10 tenant a finished 157 due 112 MISSED
+j08 tenant a finished 162 due 111 MISSED
+risk seed=7 met=6/12
+j01 tenant a finished 28 due 53 MET
+j00 tenant b finished 34 due 27 MISSED
+j02 tenant b finished 44 due 51 MET
+j06 tenant b finished 62 due 85 MET
+j03 tenant b finished 66 due 92 MET
+j05 tenant b finished 81 due 127 MET
+j10 tenant a finished 87 due 127 MET
+j04 tenant b finished 107 due 52 MISSED
+j09 tenant a finished 118 due 130 MET
+j08 tenant a finished 128 due 132 MET
+j07 tenant b finished 138 due 97 MISSED
+j11 tenant b finished 157 due 130 MISSED
+risk seed=8 met=8/12
+j00 tenant b finished 30 due 43 MET
+j01 tenant b finished 34 due 55 MET
+j05 tenant b finished 50 due 58 MET
+j02 tenant a finished 54 due 54 MISSED
+j04 tenant a finished 65 due 54 MISSED
+j09 tenant a finished 77 due 98 MET
+j06 tenant a finished 95 due 109 MET
+j03 tenant b finished 112 due 77 MISSED
+j08 tenant a finished 114 due 115 MET
+j11 tenant b finished 130 due 88 MISSED
+j07 tenant b finished 141 due 87 MISSED
+j10 tenant a finished 145 due 131 MISSED
+risk seed=9 met=6/12
+j02 tenant b finished 31 due 38 MET
+j00 tenant a finished 45 due 78 MET
+j01 tenant b finished 51 due 65 MET
+j04 tenant b finished 62 due 83 MET
+j07 tenant a finished 65 due 87 MET
+j08 tenant a finished 82 due 103 MET
+j05 tenant b finished 91 due 54 MISSED
+j11 tenant b finished 112 due 124 MET
+j03 tenant a finished 117 due 57 MISSED
+j10 tenant a finished 125 due 89 MISSED
+j06 tenant b finished 139 due 61 MISSED
+j09 tenant a finished 159 due 101 MISSED
+risk seed=10 met=7/12

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.log
+.DS_Store
+
+# Large raw datasets
+data/batch_task.csv
+data/batch_task.tar.gz
+data/runtime_training.csv
+
+# Local backups
+*.bak
+*.pre_units_backup

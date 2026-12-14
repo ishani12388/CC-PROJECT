@@ -1,0 +1,15 @@
+KUBERNETES RETRY TEST RESULTS
+
+Submitted: 6
+Completed: 5
+Failed: 1
+Retry admissions: 4
+Retry exhausted: 0
+Pending: 0
+Waiting for node capacity: 0
+Unreleased reservations: 0
+Tenant usage:
+tenant-A: CPU 0.0, Memory 0.0
+tenant-B: CPU 0.0, Memory 0.0
+
+KUBERNETES RETRY TEST: PASS

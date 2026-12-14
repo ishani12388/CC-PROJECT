@@ -1,0 +1,290 @@
+===== RFDS PROJECT EVIDENCE =====
+DATE:
+Mon Dec 14 07:37:56 UTC 2026
+
+PYTHON:
+Python 3.12.3
+
+PROJECT FILES:
+./.gitignore
+./1_exp1_baseline_vs_edf.png
+./2_deadlines_met.png
+./3_per_seed.png
+./4_tenant_rates.png
+./5_jain_fairness.png
+./6_ablation.png
+./7_tradeoff.png
+./README.md
+./__pycache__/admission.cpython-312.pyc
+./__pycache__/rfds_capacity_check.cpython-312.pyc
+./__pycache__/rfds_concurrent_dispatch.cpython-312.pyc
+./__pycache__/rfds_demo.cpython-312.pyc
+./__pycache__/rfds_fairness_check.cpython-312.pyc
+./__pycache__/rfds_integrated.cpython-312.pyc
+./__pycache__/rfds_k8s_dispatch.cpython-312.pyc
+./__pycache__/rfds_k8s_lifecycle.cpython-312.pyc
+./__pycache__/rfds_k8s_retry_dispatch.cpython-312.pyc
+./__pycache__/rfds_node_capacity.cpython-312.pyc
+./ablation.py
+./ablation_results.txt
+./admission.py
+./admission.py.bak
+./baseline.sh
+./capture_terminal.ps1
+./cluster.yaml
+./data/batch_task.csv
+./data/batch_task.tar.gz
+./data/runtime_sample_200k.csv
+./data/runtime_training.csv
+./dispatch.py
+./edf.sh
+./hard.py
+./hard_results.txt
+./make_ablation.py
+./make_graphs.py
+./make_rfds.py
+./make_risk.py
+./models/alibaba_quantile_predictor.py
+./models/runtime_p50.joblib
+./models/runtime_p80.joblib
+./models/runtime_p90.joblib
+./models/runtime_predictor.py
+./models/train_runtime_quantiles.py
+./results.txt
+./results/baseline_comparison.csv
+./results/policy_comparison_trace_replay.csv
+./rfds.py
+./rfds_capacity_check.py
+./rfds_concurrent_dispatch.py
+./rfds_defer_retry.py
+./rfds_demo.py
+./rfds_fairness_check.py
+./rfds_integrated.py
+./rfds_integrated.py.bak
+./rfds_integrated.py.pre_units_backup
+./rfds_k8s_dispatch.py
+./rfds_k8s_lifecycle.py
+./rfds_k8s_retry_dispatch.py
+./rfds_node_capacity.py
+./rfds_results.txt
+./rfds_retry_queue.py
+./risk.py
+./risk_results.txt
+./summary.py
+./summary.txt
+./validation/alibaba_holdout_metrics.csv
+./validation/alibaba_holdout_predictions.csv
+./validation/expand_k8s_calibration.py
+./validation/expand_k8s_v2.py
+./validation/kubernetes_cpu_calibration.csv
+./validation/kubernetes_cpu_extended.csv
+./validation/kubernetes_model_check.csv
+./validation/repeat_variable_groups.py
+./validation/resume_k8s_calibration.py
+./validation/run_k8s_calibration.py
+./validation/save_alibaba_evaluation.py
+
+MODEL FILES:
+total 688K
+drwxr-xr-x 2 chaitra chaitra 4.0K Dec 14 06:33 __pycache__
+-rw-r--r-- 1 chaitra chaitra 1.1K Dec 14 03:36 alibaba_quantile_predictor.py
+-rw-r--r-- 1 chaitra chaitra 222K Dec 14 03:31 runtime_p50.joblib
+-rw-r--r-- 1 chaitra chaitra 222K Dec 14 03:31 runtime_p80.joblib
+-rw-r--r-- 1 chaitra chaitra 222K Dec 14 03:31 runtime_p90.joblib
+-rw-r--r-- 1 chaitra chaitra 1.5K Dec 13 19:02 runtime_predictor.py
+-rw-r--r-- 1 chaitra chaitra 2.9K Dec 14 03:31 train_runtime_quantiles.py
+
+EXPERIMENT RESULTS:
+results/:
+total 8.0K
+-rw-r--r-- 1 chaitra chaitra 345 Dec 14 05:33 baseline_comparison.csv
+-rw-r--r-- 1 chaitra chaitra 543 Dec 14 05:35 policy_comparison_trace_replay.csv
+
+validation/:
+total 3.3M
+-rw-r--r-- 1 chaitra chaitra  632 Dec 14 03:46 alibaba_holdout_metrics.csv
+-rw-r--r-- 1 chaitra chaitra 3.3M Dec 14 03:46 alibaba_holdout_predictions.csv
+-rw-r--r-- 1 chaitra chaitra 5.0K Dec 14 03:52 expand_k8s_calibration.py
+-rw-r--r-- 1 chaitra chaitra 5.1K Dec 14 04:58 expand_k8s_v2.py
+-rw-r--r-- 1 chaitra chaitra  754 Dec 14 03:48 kubernetes_cpu_calibration.csv
+-rw-r--r-- 1 chaitra chaitra  11K Dec 14 05:20 kubernetes_cpu_extended.csv
+-rw-r--r-- 1 chaitra chaitra  275 Dec 14 03:43 kubernetes_model_check.csv
+-rw-r--r-- 1 chaitra chaitra 4.8K Dec 14 05:12 repeat_variable_groups.py
+-rw-r--r-- 1 chaitra chaitra 3.9K Dec 14 04:54 resume_k8s_calibration.py
+-rw-r--r-- 1 chaitra chaitra 4.3K Dec 14 03:47 run_k8s_calibration.py
+-rw-r--r-- 1 chaitra chaitra 3.6K Dec 14 03:46 save_alibaba_evaluation.py
+
+KIND CLUSTER:
+NAME                 STATUS   ROLES           AGE   VERSION
+kind-control-plane   Ready    control-plane   14h   v1.37.0
+kind-worker          Ready    <none>          14h   v1.37.0
+kind-worker2         Ready    <none>          14h   v1.37.0
+kind-worker3         Ready    <none>          14h   v1.37.0
+
+RFDS NAMESPACE:
+NAME                    STATUS     COMPLETIONS   DURATION   AGE
+cpu2-1000000-m250-r1    Complete   1/1           5s         3h45m
+cpu2-1000000-m250-r2    Complete   1/1           3s         3h45m
+cpu2-1000000-m250-r3    Complete   1/1           6s         3h45m
+cpu2-1000000-m500-r1    Complete   1/1           4s         3h43m
+cpu2-1000000-m500-r2    Complete   1/1           4s         3h43m
+cpu2-1000000-m500-r3    Complete   1/1           5s         3h43m
+cpu2-3000000-m250-r1    Complete   1/1           10s        3h45m
+cpu2-3000000-m250-r2    Complete   1/1           8s         3h45m
+cpu2-3000000-m250-r3    Complete   1/1           9s         3h44m
+cpu2-3000000-m500-r1    Complete   1/1           6s         3h43m
+cpu2-3000000-m500-r2    Complete   1/1           6s         3h43m
+cpu2-3000000-m500-r3    Complete   1/1           5s         3h43m
+cpu2-6000000-m250-r1    Complete   1/1           15s        3h44m
+cpu2-6000000-m250-r2    Complete   1/1           18s        3h44m
+cpu2-6000000-m250-r3    Complete   1/1           15s        3h44m
+cpu2-6000000-m500-r1    Complete   1/1           9s         3h43m
+cpu2-6000000-m500-r2    Complete   1/1           6s         3h43m
+cpu2-6000000-m500-r3    Complete   1/1           9s         3h42m
+cpu3-1000000-m750-r1    Complete   1/1           5s         165m
+cpu3-1000000-m750-r2    Complete   1/1           5s         165m
+cpu3-1000000-m750-r3    Complete   1/1           5s         164m
+cpu3-3000000-m750-r1    Complete   1/1           6s         164m
+cpu3-3000000-m750-r2    Complete   1/1           6s         164m
+cpu3-3000000-m750-r3    Complete   1/1           3s         164m
+cpu3-6000000-m750-r1    Complete   1/1           9s         164m
+cpu3-6000000-m750-r2    Complete   1/1           8s         164m
+cpu3-6000000-m750-r3    Complete   1/1           6s         164m
+cpu4-12000000-m250-r1   Complete   1/1           45s        155m
+cpu4-12000000-m250-r2   Complete   1/1           53s        154m
+cpu4-12000000-m250-r3   Complete   1/1           47s        153m
+cpu4-12000000-m500-r1   Complete   1/1           24s        151m
+cpu4-12000000-m500-r2   Complete   1/1           23s        150m
+cpu4-12000000-m500-r3   Complete   1/1           23s        150m
+cpu4-12000000-m750-r1   Complete   1/1           17s        148m
+cpu4-12000000-m750-r2   Complete   1/1           12s        147m
+cpu4-12000000-m750-r3   Complete   1/1           14s        147m
+cpu4-2000000-m250-r1    Complete   1/1           11s        159m
+cpu4-2000000-m250-r2    Complete   1/1           13s        158m
+cpu4-2000000-m250-r3    Complete   1/1           9s         158m
+cpu4-2000000-m500-r1    Complete   1/1           6s         152m
+cpu4-2000000-m500-r2    Complete   1/1           4s         152m
+cpu4-2000000-m500-r3    Complete   1/1           7s         152m
+cpu4-2000000-m750-r1    Complete   1/1           6s         149m
+cpu4-2000000-m750-r2    Complete   1/1           5s         149m
+cpu4-2000000-m750-r3    Complete   1/1           3s         149m
+cpu4-4000000-m250-r1    Complete   1/1           18s        158m
+cpu4-4000000-m250-r2    Complete   1/1           16s        158m
+cpu4-4000000-m250-r3    Complete   1/1           16s        157m
+cpu4-4000000-m500-r1    Complete   1/1           10s        152m
+cpu4-4000000-m500-r2    Complete   1/1           10s        152m
+cpu4-4000000-m500-r3    Complete   1/1           10s        152m
+cpu4-4000000-m750-r1    Complete   1/1           8s         149m
+cpu4-4000000-m750-r2    Complete   1/1           7s         149m
+cpu4-4000000-m750-r3    Complete   1/1           7s         148m
+cpu4-500000-m250-r1     Complete   1/1           6s         159m
+cpu4-500000-m250-r2     Complete   1/1           7s         159m
+cpu4-500000-m250-r3     Complete   1/1           7s         159m
+cpu4-500000-m500-r1     Complete   1/1           5s         153m
+cpu4-500000-m500-r2     Complete   1/1           5s         152m
+cpu4-500000-m500-r3     Complete   1/1           3s         152m
+cpu4-500000-m750-r1     Complete   1/1           3s         149m
+cpu4-500000-m750-r2     Complete   1/1           3s         149m
+cpu4-500000-m750-r3     Complete   1/1           4s         149m
+cpu4-8000000-m250-r1    Complete   1/1           40s        157m
+cpu4-8000000-m250-r2    Complete   1/1           40s        156m
+cpu4-8000000-m250-r3    Complete   1/1           35s        156m
+cpu4-8000000-m500-r1    Complete   1/1           17s        151m
+cpu4-8000000-m500-r2    Complete   1/1           14s        151m
+cpu4-8000000-m500-r3    Complete   1/1           14s        151m
+cpu4-8000000-m750-r1    Complete   1/1           10s        148m
+cpu4-8000000-m750-r2    Complete   1/1           10s        148m
+cpu4-8000000-m750-r3    Complete   1/1           10s        148m
+cpu5-12000000-m250-r4   Complete   1/1           53s        142m
+cpu5-12000000-m250-r5   Complete   1/1           52s        141m
+cpu5-12000000-m250-r6   Complete   1/1           45s        140m
+cpu5-12000000-m750-r4   Complete   1/1           14s        138m
+cpu5-12000000-m750-r5   Complete   1/1           10s        137m
+cpu5-12000000-m750-r6   Complete   1/1           14s        137m
+cpu5-2000000-m250-r4    Complete   1/1           12s        145m
+cpu5-2000000-m250-r5    Complete   1/1           13s        144m
+cpu5-2000000-m250-r6    Complete   1/1           12s        144m
+cpu5-2000000-m750-r4    Complete   1/1           5s         139m
+cpu5-2000000-m750-r5    Complete   1/1           5s         139m
+cpu5-2000000-m750-r6    Complete   1/1           3s         139m
+cpu5-4000000-m750-r4    Complete   1/1           6s         139m
+cpu5-4000000-m750-r5    Complete   1/1           7s         138m
+cpu5-4000000-m750-r6    Complete   1/1           7s         138m
+cpu5-500000-m250-r4     Complete   1/1           4s         145m
+cpu5-500000-m250-r5     Complete   1/1           5s         145m
+cpu5-500000-m250-r6     Complete   1/1           7s         145m
+cpu5-500000-m500-r4     Complete   1/1           5s         139m
+cpu5-500000-m500-r5     Complete   1/1           3s         139m
+cpu5-500000-m500-r6     Complete   1/1           4s         139m
+cpu5-500000-m750-r4     Complete   1/1           1s         139m
+cpu5-500000-m750-r5     Complete   1/1           4s         139m
+cpu5-500000-m750-r6     Complete   1/1           3s         139m
+cpu5-8000000-m250-r4    Complete   1/1           36s        144m
+cpu5-8000000-m250-r5    Complete   1/1           39s        143m
+cpu5-8000000-m250-r6    Complete   1/1           35s        143m
+cpu5-8000000-m750-r4    Complete   1/1           9s         138m
+cpu5-8000000-m750-r5    Complete   1/1           10s        138m
+cpu5-8000000-m750-r6    Complete   1/1           9s         138m
+precise-10s             Complete   1/1           43s        3h58m
+precise-30s             Complete   1/1           64s        3h58m
+precise-60s             Complete   1/1           84s        3h58m
+rfds-42-00-edf          Failed     0/1           114m       114m
+rfds-42-00-fcfs         Failed     0/1           118m       118m
+rfds-42-00-lst          Failed     0/1           110m       110m
+rfds-42-00-rfds         Complete   1/1           6s         105m
+rfds-42-01-fcfs         Failed     0/1           118m       118m
+rfds-42-01-rfds         Complete   1/1           36s        106m
+rfds-42-02-edf          Failed     0/1           114m       114m
+rfds-42-02-fcfs         Failed     0/1           118m       118m
+rfds-42-02-lst          Failed     0/1           110m       110m
+rfds-42-02-rfds         Complete   1/1           3s         105m
+rfds-42-03-rfds         Complete   1/1           5s         105m
+rfds-42-04-edf          Failed     0/1           114m       114m
+rfds-42-04-lst          Failed     0/1           110m       110m
+rfds-42-04-rfds         Complete   1/1           4s         105m
+rfds-42-05-rfds         Complete   1/1           5s         105m
+rfds-42-06-rfds         Complete   1/1           5s         105m
+rfds-42-07-rfds         Complete   1/1           6s         105m
+rfds-42-08-rfds         Complete   1/1           3s         105m
+rfds-42-09-rfds         Complete   1/1           5s         105m
+rfds-42-10-rfds         Complete   1/1           37s        106m
+rfds-42-11-rfds         Complete   1/1           37s        106m
+rfds-batch-00-d1eb44    Complete   1/1           5s         58m
+rfds-batch-01-25cdd6    Complete   1/1           4s         58m
+rfds-batch-02-8478d2    Complete   1/1           4s         58m
+rfds-batch-03-1fba57    Complete   1/1           4s         58m
+rfds-batch-04-c1dd95    Complete   1/1           3s         58m
+rfds-batch-05-b8f5c0    Complete   1/1           3s         58m
+rfds-life-c9682b65-0    Complete   1/1           4s         55m
+rfds-life-c9682b65-1    Complete   1/1           5s         55m
+rfds-life-c9682b65-2    Complete   1/1           4s         55m
+rfds-life-c9682b65-3    Complete   1/1           4s         55m
+rfds-life-c9682b65-4    Complete   1/1           4s         55m
+rfds-life-c9682b65-5    Failed     0/1           55m        55m
+rfds-live-001           Complete   1/1           4s         60m
+rfds-retry-153ced0d-0   Complete   1/1           4s         50m
+rfds-retry-153ced0d-1   Complete   1/1           4s         50m
+rfds-retry-153ced0d-2   Complete   1/1           3s         50m
+rfds-retry-153ced0d-3   Complete   1/1           3s         50m
+rfds-retry-153ced0d-4   Complete   1/1           4s         50m
+rfds-retry-153ced0d-5   Failed     0/1           50m        50m
+rfds-retry-16f77d52-0   Complete   1/1           4s         47m
+rfds-retry-16f77d52-1   Complete   1/1           4s         47m
+rfds-retry-16f77d52-2   Complete   1/1           4s         47m
+rfds-retry-16f77d52-3   Complete   1/1           5s         47m
+rfds-retry-16f77d52-4   Complete   1/1           4s         47m
+rfds-retry-16f77d52-5   Failed     0/1           47m        47m
+rfds-retry-e09b2bcc-0   Complete   1/1           4s         52m
+rfds-retry-e09b2bcc-1   Complete   1/1           4s         52m
+sha256-1000000-r1       Complete   1/1           4s         3h50m
+sha256-1000000-r2       Complete   1/1           3s         3h50m
+sha256-3000000-r1       Complete   1/1           6s         3h50m
+sha256-3000000-r2       Complete   1/1           6s         3h50m
+sha256-6000000-r1       Complete   1/1           9s         3h50m
+sha256-6000000-r2       Complete   1/1           6s         3h50m
+validation-10s          Complete   1/1           11s        4h
+validation-20s          Complete   1/1           20s        4h
+validation-30s          Complete   1/1           31s        4h
+validation-45s          Complete   1/1           43s        4h
+validation-5s           Complete   1/1           7s         4h
+validation-60s          Complete   1/1           58s        4h
