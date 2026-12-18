@@ -1,7 +1,7 @@
 # Risk-Aware and Fair Deadline-Constrained Scheduling of Multi-Tenant Batch Workloads in Kubernetes
 
 Cloud Computing lab project, B.E. CSE (AI), KLE Technological University, Hubballi.
-Author: Chaitra ([@vchaitrad](https://github.com/vchaitrad))
+
 
 ---
 
